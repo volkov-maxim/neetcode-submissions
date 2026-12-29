@@ -1,4 +1,4 @@
-# Brute-force O(N).
+# Brute-force O(N*N).
 class Solution:
     def maxArea(self, heights: List[int]) -> int:
         max_area = 0
